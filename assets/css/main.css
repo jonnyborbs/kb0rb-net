@@ -146,21 +146,11 @@ main { padding-bottom: 5rem; }
 .section { padding-block: clamp(3rem, 8vw, 5rem); }
 .section + .section { border-top: 1px solid hsl(var(--border)); }
 
-.section-head { margin-bottom: 2rem; }
-.section-head h2 { margin-bottom: .35rem; }
-.section-head .rule {
-  width: 3rem; height: 3px; border-radius: 2px;
-  background: hsl(var(--primary));
-  margin-bottom: 1.25rem;
-}
-
 .lead {
   font-size: clamp(1.05rem, 1rem + .3vw, 1.25rem);
   color: hsl(var(--foreground) / .82);
   max-width: 46rem;
 }
-
-.muted { color: hsl(var(--muted-foreground)); }
 
 /* --- header --------------------------------------------------------------- */
 
@@ -550,20 +540,6 @@ a.value .icon { width: .85rem; height: .85rem; opacity: .7; }
 .project-card .tagline { margin: 0; color: hsl(var(--primary)); font-size: .9rem; font-weight: 500; }
 .project-card p.summary { margin: 0; color: hsl(var(--muted-foreground)); font-size: .95rem; flex: 1; }
 
-.tag-row { display: flex; flex-wrap: wrap; gap: .4rem; margin: .25rem 0 0; }
-.tag {
-  display: inline-flex;
-  align-items: center;
-  padding: .2rem .6rem;
-  border-radius: 999px;
-  border: 1px solid hsl(var(--border));
-  background: hsl(var(--surface-raised) / .6);
-  color: hsl(var(--muted-foreground));
-  font-size: .78rem;
-  letter-spacing: .01em;
-}
-.tag-status { border-color: hsl(var(--primary) / .3); background: hsl(var(--primary) / .1); color: hsl(var(--primary)); }
-
 .card-cta {
   display: inline-flex;
   align-items: center;
@@ -625,16 +601,6 @@ a.value .icon { width: .85rem; height: .85rem; opacity: .7; }
 .page-head h1 { margin-bottom: .5rem; }
 
 .project-head { display: flex; gap: 1.25rem; align-items: flex-start; }
-.project-head-icon {
-  display: grid; place-items: center;
-  width: 3.25rem; height: 3.25rem;
-  flex: none;
-  margin-top: .35rem;
-  border-radius: var(--radius);
-  background: hsl(var(--primary) / .12);
-  color: hsl(var(--primary));
-}
-.project-head-icon .icon { width: 1.6rem; height: 1.6rem; }
 
 .breadcrumb {
   padding-top: 1.5rem;
