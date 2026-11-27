@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f8fc" media="(prefers-color-scheme: light)">
+
+  <title>MemKey 705 | KB0RB</title>
+  <meta name="description" content="MemKey 705 sends the Icom IC-705's eight CW keyer memories and eight voice memories from an iPhone or iPad, over the radio's own Bluetooth — a memory keypad for POTA and contests. No cables, no accounts, and nothing about your operating leaves your device.">
+  <link rel="canonical" href="https://kb0rb.net/projects/memkey-705/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KB0RB">
+  <meta property="og:title" content="MemKey 705">
+  <meta property="og:description" content="MemKey 705 sends the Icom IC-705's eight CW keyer memories and eight voice memories from an iPhone or iPad, over the radio's own Bluetooth — a memory keypad for POTA and contests. No cables, no accounts, and nothing about your operating leaves your device.">
+  <meta property="og:url" content="https://kb0rb.net/projects/memkey-705/">
+  <meta property="og:image" content="https://kb0rb.net/assets/img/og-memkey-705.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MemKey 705">
+  <meta name="twitter:description" content="MemKey 705 sends the Icom IC-705's eight CW keyer memories and eight voice memories from an iPhone or iPad, over the radio's own Bluetooth — a memory keypad for POTA and contests. No cables, no accounts, and nothing about your operating leaves your device.">
+  <meta name="twitter:image" content="https://kb0rb.net/assets/img/og-memkey-705.jpg">
+
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/css/main.css">
+
+  <script>
+    // Set the theme before first paint so there is no flash of the wrong colours.
+    (function () {
+      try {
+        var stored = localStorage.getItem('kb0rb-theme');
+        document.documentElement.dataset.theme =
+          stored === 'light' || stored === 'dark' ? stored : 'dark';
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite: definitions only, hidden by the .sprite rule in main.css.
+       An icon is drawn by an svg.icon whose use element points at one of the
+       symbol ids below - see the header and footer for examples.
+       This block is identical on every page; add a new icon to all of them. -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <defs>
+    <symbol id="i-antenna" viewBox="0 0 24 24"><path d="M2 12 7 2M7 12l5-10M12 12l5-10M17 12l5-10M4.5 7h15M12 16v6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+    <symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M4.93 19.07a10 10 0 0 1 0-14.14M7.76 16.24a6 6 0 0 1 0-8.48M16.24 7.76a6 6 0 0 1 0 8.48M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/></symbol>
+    <symbol id="i-signal" viewBox="0 0 24 24"><path d="M3 20v-4M9 20V10M15 20V5M21 20V2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <svg class="icon brand-icon" aria-hidden="true" focusable="false"><use href="#i-signal"/></svg>
+        <span class="brand-call">KB0RB</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/projects/" class="is-active" aria-current="page">Projects</a>
+        <a href="/equipment/">Equipment</a>
+        <a href="/contact/">Contact</a>
+        <a href="https://ko-fi.com/kb0rb" class="is-accent" target="_blank" rel="noopener">Support KB0RB</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light theme">
+          <svg class="icon theme-icon-dark" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg>
+          <svg class="icon theme-icon-light" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg>
+        </button>
+        <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <svg class="icon nav-icon-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+          <svg class="icon nav-icon-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="/projects/">Projects</a> <span>/</span> MemKey 705</p>
+
+      <header class="page-head project-head">
+        <img class="app-icon app-icon-lg" src="/assets/img/memkey-705-icon.png" alt="" width="256" height="256">
+        <div>
+          <h1>MemKey 705</h1>
+          <p class="lead">One-tap CW &amp; voice memories for your IC-705</p>
+          <div class="badge-row">
+            <span class="tag-status">Coming soon to the App Store</span>
+            <a class="kofi-badge" href="https://ko-fi.com/kb0rb" target="_blank" rel="noopener">
+              <img src="/assets/img/support_me_on_kofi_badge_red.png"
+                   alt="Support MemKey 705 on Ko-Fi" width="672" height="356">
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <div class="prose">
+        <p>MemKey 705 turns an iPhone or iPad into a memory keypad for the Icom IC-705. Tap a
+        key and the radio sends one of its own eight CW keyer memories or eight voice memories,
+        over the radio's built-in Bluetooth &mdash; no cable, no interface box, no laptop. It is
+        built for the moments when you want big, obvious keys in front of you: calling CQ on a
+        POTA activation, or running exchanges in a contest.</p>
+
+        <h2>What it does</h2>
+
+        <ul>
+          <li><strong>Tap to send, hold to repeat.</strong> A tap sends a memory once; hold for a
+          second to repeat it, just like the radio's own on-screen controls. The key stays red while the radio
+          is transmitting.</li>
+          <li><strong>CW and voice banks.</strong> Switching memory type also puts the radio into the
+          matching mode. CW memory labels are read from the radio itself but voice memory names you
+          type in the app.</li>
+          <li><strong>Contest numbers that stay in step.</strong> The serial number key uses the
+          radio's own counter and number style, so sends from the front panel and from the app
+          don't drift apart.</li>
+          <li><strong>The controls you reach for.</strong>Control break-in (off, semi or full), mode, from the app. WPM
+          and radio power status are displayed.</li>
+          <li><strong>A big STOP button.</strong>Easy to stop sending if conditions require it.</li>
+          <li><strong>Fast, simple, setup/</strong> The app pairs to the radio in one step and reconnects 
+          to the paired radio automatically.</li>
+        </ul>
+
+        <h2>Which radio, and how it connects</h2>
+
+        <p>MemKey 705 works with the Icom IC-705, and only the IC-705 &mdash; it speaks Icom's
+        CI-V commands over Bluetooth LE. Tested against radio firmware 1.40. It needs iOS 17 or
+        later, on iPhone or iPad.</p>
+
+        <p>Pairing happens inside the app rather than in iOS Settings. On the radio, go to
+        <strong>MENU &gt; SET &gt; Bluetooth Set &gt; Pairing Reception</strong>, then tap
+        <strong>Connect</strong> in MemKey 705. If the radio reports a pairing failure, its
+        paired-device list is usually full &mdash; delete a device you no longer use and try
+        again.</p>
+
+        <h2>Worth knowing</h2>
+
+        <ul>
+          <li>Voice memory names can't be read back from the radio, so you label those yourself
+          in the app.</li>
+          <li>While the app respects the radio's repeat setting, it does add an app-only timeout 
+          for repeated messages. This timeout is configurable in the settings.</li>
+          <li>A message longer than 30 characters is sent in parts, with the app working out the
+          timing.</li>
+          <li>The app has to be on screen. Leaving it stops whatever is sending &mdash; there is
+          no background keying.</li>
+          <li>CW sidetone and break-in follow the radio's own settings, exactly as they do when
+          you send from the front panel.</li>
+        </ul>
+
+        <h2>Before you transmit</h2>
+
+        <p>Every memory key on the screen keys the transmitter. Test into a dummy load at low
+        power before you rely on it on the air.</p>
+
+        <h2>Your radio, your data</h2>
+
+        <p>MemKey 705 has no networking code at all. It talks to your radio over Bluetooth and to
+        nothing else &mdash; no accounts, no servers of mine, no analytics. Your settings and
+        memory labels stay on your device, and deleting the app removes them. The
+        <a href="/projects/memkey-705/privacy/">privacy policy</a> has the detail.</p>
+
+        <h2>Support</h2>
+
+        <p>Questions, bugs and feature requests go to
+        <a href="mailto:support@greylineft8.com?subject=MemKey%20705%20question">support@greylineft8.com</a>.
+        MemKey 705 is not affiliated with or endorsed by Icom Inc.</p>
+
+        <h2>Acknowledgements</h2>
+
+        <p>The Bluetooth handshake was worked out with help from K7MDL2's
+        IC-705-BLE-Serial-Example and N8HM's OrbitDeck.</p>
+      </div>
+
+      <div class="prose">
+        <h2>Documents</h2>
+        <ul class="link-list">
+          <li><a href="/projects/memkey-705/privacy/"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg> App Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="/">
+          <svg class="icon brand-icon" aria-hidden="true" focusable="false"><use href="#i-radio"/></svg>
+          <span class="brand-call">KB0RB</span>
+        </a>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/projects/">Projects</a>
+          <a href="/equipment/">Equipment</a>
+          <a href="/contact/">Contact</a>
+          <a href="https://ko-fi.com/kb0rb" class="is-accent" target="_blank" rel="noopener">Support KB0RB</a>
+        </nav>
+
+        <p class="footer-copy">&copy; 2026 Jon / KB0RB</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="memberships">
+          <a href="https://www.arrl.org" target="_blank" rel="noopener">ARRL</a><span class="sep">&bull;</span>
+          <a href="https://w6vvr.net" target="_blank" rel="noopener">Vaca Valley Radio Club</a><span class="sep">&bull;</span>
+          <a href="https://www.sacvalleymesh.com" target="_blank" rel="noopener">Sac Valley Mesh</a>
+        </p>
+        <p class="grid-note">QTH Vacaville, California &middot; Grid <span class="mono">CM98aj</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

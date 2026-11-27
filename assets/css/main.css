@@ -540,6 +540,22 @@ a.value .icon { width: .85rem; height: .85rem; opacity: .7; }
 .project-card .tagline { margin: 0; color: hsl(var(--primary)); font-size: .9rem; font-weight: 500; }
 .project-card p.summary { margin: 0; color: hsl(var(--muted-foreground)); font-size: .95rem; flex: 1; }
 
+/* Release status for a project that isn't on the App Store yet — it stands in
+   for the download badge until there's a real one to show. The wrapper keeps
+   the pill from stretching in the card's column layout. */
+.tag-row { margin: .25rem 0 0; }
+.tag-status {
+  display: inline-flex;
+  align-items: center;
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  border: 1px solid hsl(var(--primary) / .3);
+  background: hsl(var(--primary) / .1);
+  color: hsl(var(--primary));
+  font-size: .78rem;
+  letter-spacing: .01em;
+}
+
 .card-cta {
   display: inline-flex;
   align-items: center;
