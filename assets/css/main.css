@@ -489,6 +489,37 @@ a.value .icon { width: .85rem; height: .85rem; opacity: .7; }
   grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
 }
 
+/* Support bar: a full-width panel above the project grid, carrying the pitch
+   on the left and the Ko-fi badge on the right. The badge keeps its intrinsic
+   size while the text takes the slack; below roughly 40rem the two stack and
+   the badge sits under the text. */
+.support-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.1rem 1.75rem;
+  padding: clamp(1.1rem, 3vw, 1.5rem);
+  margin-bottom: 2rem;
+}
+
+.support-bar > div { flex: 1 1 24rem; }
+
+.support-bar h2 {
+  margin: 0 0 .3rem;
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+}
+
+.support-bar p {
+  margin: 0;
+  max-width: 58ch;
+  color: hsl(var(--muted-foreground));
+  font-size: .95rem;
+}
+
+.support-bar .kofi-badge { flex: none; }
+
 /* A card holds more than one link (title, App Store badge, call to action),
    so it is a container rather than a single anchor. */
 .project-card {
@@ -669,6 +700,12 @@ a.value .icon { width: .85rem; height: .85rem; opacity: .7; }
   background: hsl(var(--primary) / .08);
   border-radius: var(--radius-sm);
 }
+/* A trailing disclaimer or attribution line — quieter than body prose. */
+.fine-print {
+  font-size: .875rem;
+  color: hsl(var(--muted-foreground));
+}
+
 .callout .icon { color: hsl(var(--primary)); margin-top: .2rem; }
 .callout > div > :last-child { margin-bottom: 0; }
 
